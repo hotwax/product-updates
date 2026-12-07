@@ -2,5 +2,33 @@
   "e99eec3b9d4358b643d9707668c069fe7ea36434ce74c8f4d5101c43ce91ecaf": {
     "filePath": "assets/product-updates/2026-08/shopify-inventory-publishing-flow.png",
     "altText": "Shopify inventory publishing flow, from a committed source event through sellable quantity calculation, batching, delivery, and retry."
+  },
+  "657fdba98c68e659f363a33c35ff4f51bb3045203b301557eb8f32812afbca6e": {
+    "filePath": "assets/product-updates/2026-10/preorder-supply-preview.png",
+    "altText": "Pre-order workspace flow connecting purchase orders, future supply, and Shopify parking inventory."
+  },
+  "0bbaf361c2725503e956f922cb5b4e30e1d015426e79ed49af14b75df0a501c6": {
+    "filePath": "assets/product-updates/2026-10/product-calendar.png",
+    "altText": "Product calendar workflow for searching the store catalog and updating lifecycle dates."
+  },
+  "179dca12fcda732d0835d817fc4b9e00b74bad72b0d71614f81a0dba24de8347": {
+    "filePath": "assets/product-updates/2026-10/shopify-transfer-control.png",
+    "altText": "Shopify transfer sync monitoring, missing mapping inspection, and fulfillment recovery flow."
+  },
+  "20afc385f9dd380dda2091a535babd55f39e45a611b4cead5cead5a1fa976af6": {
+    "filePath": "assets/product-updates/2026-10/return-receipts.png",
+    "altText": "Return receipts and NetSuite settlement reconciliation lifecycle."
+  },
+  "4a623d95efb7b0c1a6269658427f14d29574aae144785edb1974007ea1f421cb": {
+    "filePath": "assets/product-updates/2026-10/bulk-operation-visibility.png",
+    "altText": "Job Manager bulk operation visibility comparing run history and Data Document exports."
+  },
+  "f68bee0698f78f2347e3a39ba269e331c27cf1b7466662dfe19da2db8236190e": {
+    "filePath": "assets/product-updates/2026-10/routing-visibility.png",
+    "altText": "Order routing history, stock warnings, and facility eligibility investigation flow."
+  },
+  "852aade058b821072862ca100fefc4f4fa2b81eb65b001a1df37ab74a80f87c9": {
+    "filePath": "assets/product-updates/2026-10/receiving-confirmation.png",
+    "altText": "Store receiving confirmation and cycle count progress workflow."
   }
 }
