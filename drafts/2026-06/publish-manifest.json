@@ -1,0 +1,73 @@
+{
+  "month": "2026-06",
+  "mode": "monthly",
+  "generatedAt": "2026-08-23T16:45:06.824Z",
+  "requestedAt": "2026-08-23T16:45:06.825Z",
+  "requestedBy": "local",
+  "replayReason": null,
+  "items": [
+    {
+      "key": "release-notes:2026-06",
+      "contentType": "release-note",
+      "title": "June 2026 Apps Release Notes",
+      "slug": "release-notes/2026-06",
+      "filePath": "drafts/2026-06/release-notes.md",
+      "metaDescription": "June turns the API foundation delivered in May into four focused operating apps. Order Manager becomes the command center for fulfillment health and exception…",
+      "tagNames": [
+        "Release Note"
+      ],
+      "contentHash": "47be2882533d83555c9816c7def34a0687aabfb78e7238b91e5b30d1b78849b7"
+    },
+    {
+      "key": "product-update:2026-06:hotwax-launches-job-manager-v2-a-maarg-first-control-plane-for-integration-operations",
+      "contentType": "product-update",
+      "title": "HotWax launches Job Manager V2, a Maarg-first control plane for integration operations",
+      "slug": "product-updates/2026-06/hotwax-launches-job-manager-v2-a-maarg-first-control-plane-for-integration-operations",
+      "filePath": "drafts/2026-06/product-updates/hotwax_launches_job_manager_v2_a_maarg_first_control_plane_for_integration_operations.md",
+      "metaDescription": "Integration operations depend on scheduled jobs, files, system messages, reports, and configuration records. When those tools are scattered across generic admi…",
+      "tagNames": [
+        "Product Update"
+      ],
+      "contentHash": "ea673b347aa782cf7109e9471d5c6b0ea3051e2141cfa44cc4bba4705cad84fe",
+      "sourceFaq": "job-manager-v2-overall.md"
+    },
+    {
+      "key": "product-update:2026-06:hotwax-launches-order-manager-as-the-fulfillment-and-exception-command-center",
+      "contentType": "product-update",
+      "title": "HotWax launches Order Manager as the fulfillment and exception command center",
+      "slug": "product-updates/2026-06/hotwax-launches-order-manager-as-the-fulfillment-and-exception-command-center",
+      "filePath": "drafts/2026-06/product-updates/hotwax_launches_order_manager_as_the_fulfillment_and_exception_command_center.md",
+      "metaDescription": "A fulfillment team should not have to start the day by stitching together open-order queues, facility dashboards, fraud holds, and messages from customer servi…",
+      "tagNames": [
+        "Product Update"
+      ],
+      "contentHash": "acf2c6b2ffb44064c4f0b3134d8e2638a1f93ba68ee3c73b084077d599d5fe6b"
+    },
+    {
+      "key": "product-update:2026-06:hotwax-launches-products-a-dedicated-app-for-operational-product-data-management",
+      "contentType": "product-update",
+      "title": "HotWax launches Products, a dedicated app for operational product data management",
+      "slug": "product-updates/2026-06/hotwax-launches-products-a-dedicated-app-for-operational-product-data-management",
+      "filePath": "drafts/2026-06/product-updates/hotwax_launches_products_a_dedicated_app_for_operational_product_data_management.md",
+      "metaDescription": "A product record becomes operational long before someone opens a detail page. Search depends on identifiers. Fulfillment depends on components, substitutes, an…",
+      "tagNames": [
+        "Product Update"
+      ],
+      "contentHash": "825129718ed60090b9c8752976921a4119441f7b4faf1534af63407d1695bcfa",
+      "sourceFaq": "products-app-overall.md"
+    },
+    {
+      "key": "product-update:2026-06:hotwax-brings-atp-routing-facility-groups-and-product-inventory-into-one-sourcing-workspace",
+      "contentType": "product-update",
+      "title": "HotWax brings ATP, routing, facility groups, and product inventory into one sourcing workspace",
+      "slug": "product-updates/2026-06/hotwax-brings-atp-routing-facility-groups-and-product-inventory-into-one-sourcing-workspace",
+      "filePath": "drafts/2026-06/product-updates/hotwax_brings_atp_routing_facility_groups_and_product_inventory_into_one_sourcing_workspace.md",
+      "metaDescription": "Routing decisions depend on ATP rules, facility groups, inventory channels, product-facility settings, and brokering rules. When those controls live in separat…",
+      "tagNames": [
+        "Product Update"
+      ],
+      "contentHash": "cbf36bebc13edb77069dc7210cf7d78c4febb54751a9f144f5419b1ab328ef83",
+      "sourceFaq": "unified-routing-sourcing-workspace.md"
+    }
+  ]
+}
