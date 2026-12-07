@@ -1,0 +1,82 @@
+{
+  "month": "2026-11",
+  "mode": "monthly",
+  "generatedAt": "2026-12-07T03:42:28.901Z",
+  "requestedAt": "2026-12-07T03:42:28.901Z",
+  "requestedBy": "local",
+  "replayReason": null,
+  "items": [
+    {
+      "key": "release-notes:2026-11",
+      "contentType": "release-note",
+      "title": "November 2026 apps release notes",
+      "slug": "release-notes/2026-11",
+      "filePath": "drafts/2026-11/release-notes.md",
+      "metaDescription": "November brings OMS-owned future inventory and pre-order routing, Inventory Transfers lifecycle tools, atomic cycle-count protection, and Shopify vs. OMS comparison.",
+      "tagNames": [
+        "Release Note"
+      ],
+      "contentHash": "65beb5892c7ec6fc5f735c50811be47ade96ebe89f8c826b7625f6f724d6d170"
+    },
+    {
+      "key": "product-update:2026-11:future-inventory-and-preorder-operations",
+      "contentType": "product-update",
+      "title": "Connect future inventory, order routing, and Shopify pre-order fulfillment",
+      "slug": "product-updates/2026-11/future-inventory-and-preorder-operations",
+      "filePath": "drafts/2026-11/product-updates/future-inventory-and-preorder-operations.md",
+      "metaDescription": "HotWax Commerce moves future-inventory ownership into the OMS, connects order routing fallback, and aligns Shopify pre-order holds and history.",
+      "tagNames": [
+        "Product Update"
+      ],
+      "contentHash": "e3584008701ba413da666f56e802831c638281f0748d90d4c288a60c45b63b74"
+    },
+    {
+      "key": "product-update:2026-11:inventory-transfers-and-store-fulfillment",
+      "contentType": "product-update",
+      "title": "Manage inventory transfers alongside cleaner store fulfillment",
+      "slug": "product-updates/2026-11/inventory-transfers-and-store-fulfillment",
+      "filePath": "drafts/2026-11/product-updates/inventory-transfers-and-store-fulfillment.md",
+      "metaDescription": "Transfers v3.3.0 introduces direct InventoryTransfer lifecycle management, while BOPIS and Fulfillment improve rejection, search, and digital-good handling.",
+      "tagNames": [
+        "Product Update"
+      ],
+      "contentHash": "6f81541739e371740e6eb79cab72ac461b132e3c43f96692c83ab1a93a5fb29c"
+    },
+    {
+      "key": "product-update:2026-11:cycle-count-accuracy-and-inventory-reconciliation",
+      "contentType": "product-update",
+      "title": "Keep store cycle counts, ATP, and Shopify on-hand quantities aligned",
+      "slug": "product-updates/2026-11/cycle-count-accuracy-and-inventory-reconciliation",
+      "filePath": "drafts/2026-11/product-updates/cycle-count-accuracy-and-inventory-reconciliation.md",
+      "metaDescription": "Cycle Count v5.4.3 prevents double-counted scans, Poorti v3.6.0 resets ATP from QOH minus reservations, and Shopify adds non-destructive on-hand comparison.",
+      "tagNames": [
+        "Product Update"
+      ],
+      "contentHash": "7c61d725fd1c75b7c25611a39902d791764cee5b6b753cd74ab684997a6fa961"
+    },
+    {
+      "key": "product-update:2026-11:order-routing-diagnostics-and-product-calendar",
+      "contentType": "product-update",
+      "title": "Release the Product Calendar and routing diagnostics across store apps",
+      "slug": "product-updates/2026-11/order-routing-diagnostics-and-product-calendar",
+      "filePath": "drafts/2026-11/product-updates/order-routing-diagnostics-and-product-calendar.md",
+      "metaDescription": "Products v1.2.0 ships the paginated Product Calendar, while Order Routing v2.6.0 ships routing diagnostics, Check future inventory fixes, and streaming Circuit answers.",
+      "tagNames": [
+        "Product Update"
+      ],
+      "contentHash": "ee2e4eea1dade45ae5babe245a30a91a10444727b707dfc7a8849a49cab60d83"
+    },
+    {
+      "key": "product-update:2026-11:print-templates-sso-and-integration-reliability",
+      "contentType": "product-update",
+      "title": "Control print templates, SSO logout, and multi-package fulfillment sync",
+      "slug": "product-updates/2026-11/print-templates-sso-and-integration-reliability",
+      "filePath": "drafts/2026-11/product-updates/print-templates-sso-and-integration-reliability.md",
+      "metaDescription": "Editable print document templates, server-side SSO back-channel logout, multi-package tracking sync, and higher-throughput NetSuite/Shopify jobs ship in November.",
+      "tagNames": [
+        "Product Update"
+      ],
+      "contentHash": "04b6644b87bb737293642b36683c19151880af4b7c00d5f4bde818324de2689f"
+    }
+  ]
+}

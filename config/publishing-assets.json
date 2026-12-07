@@ -2,5 +2,25 @@
   "e99eec3b9d4358b643d9707668c069fe7ea36434ce74c8f4d5101c43ce91ecaf": {
     "filePath": "assets/product-updates/2026-08/shopify-inventory-publishing-flow.png",
     "altText": "Shopify inventory publishing flow, from a committed source event through sellable quantity calculation, batching, delivery, and retry."
+  },
+  "fb80af7c21961fc8f323a1fc70c445b2aa129cc8838edb243cac7c8a6ca04fe7": {
+    "filePath": "assets/product-updates/2026-11/future-inventory-preorder-flow.png",
+    "altText": "Future-inventory batch creation, Order Routing physical-first fallback, and Shopify pre-order parking hold flow."
+  },
+  "0b8971d27f3ce257c9ee721420327a66b27aa8730d9d44c9767fa82aa20a1b2a": {
+    "filePath": "assets/product-updates/2026-11/inventory-transfers-lifecycle.png",
+    "altText": "Inventory Transfers lifecycle workflow for filtering, creating, executing, or canceling direct InventoryTransfer records."
+  },
+  "087ca3fc3197f566f2b4cecc4bf22c30f384e9cd10f89a9b7132524e7d11ed39": {
+    "filePath": "assets/product-updates/2026-11/cycle-count-atp-shopify-compare.png",
+    "altText": "Cycle count atomic local aggregation, OMS ATP reset to QOH minus reservations, and non-destructive Shopify comparison."
+  },
+  "02d6ad13e993378ae2df3307d1b130a4fd76911d2f99f340d07696c1aa07d496": {
+    "filePath": "assets/product-updates/2026-11/sso-session-backchannel-logout.png",
+    "altText": "Sequence diagram of server-side UserSsoSession tracking and per-flow back-channel SSO logout."
+  },
+  "b2018c9bcb4c402094a6a1188932532990bcea034b197aaaaabba1a951b60df1": {
+    "filePath": "assets/product-updates/2026-11/products-and-order-routing-updates.png",
+    "altText": "Summary of Products v1.2.0 catalog calendar and Order Routing v2.6.0 diagnostics and Circuit streaming."
   }
 }
