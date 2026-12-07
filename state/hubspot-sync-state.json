@@ -121,6 +121,112 @@
           "sourceCommit": "0fa75c8ac10a42db999ab37ddbe307256aa987c1"
         }
       }
+    },
+    "2026-11": {
+      "items": {
+        "release-notes:2026-11": {
+          "filePath": "drafts/2026-11/release-notes.md",
+          "contentType": "release-note",
+          "slug": "release-notes/2026-11",
+          "contentHash": "65beb5892c7ec6fc5f735c50811be47ade96ebe89f8c826b7625f6f724d6d170",
+          "status": "pending",
+          "hubspotPostId": null,
+          "hubspotUrl": null,
+          "lastAttemptAt": null,
+          "firstPublishedAt": null,
+          "lastPublishedAt": null,
+          "lastAction": null,
+          "replayCount": 0,
+          "lastReplayReason": null,
+          "error": null,
+          "sourceCommit": "e9302c3705a32528df3f6109d59bfa12e389f980"
+        },
+        "product-update:2026-11:future-inventory-and-preorder-operations": {
+          "filePath": "drafts/2026-11/product-updates/future-inventory-and-preorder-operations.md",
+          "contentType": "product-update",
+          "slug": "product-updates/2026-11/future-inventory-and-preorder-operations",
+          "contentHash": "e3584008701ba413da666f56e802831c638281f0748d90d4c288a60c45b63b74",
+          "status": "pending",
+          "hubspotPostId": null,
+          "hubspotUrl": null,
+          "lastAttemptAt": null,
+          "firstPublishedAt": null,
+          "lastPublishedAt": null,
+          "lastAction": null,
+          "replayCount": 0,
+          "lastReplayReason": null,
+          "error": null,
+          "sourceCommit": "e9302c3705a32528df3f6109d59bfa12e389f980"
+        },
+        "product-update:2026-11:inventory-transfers-and-store-fulfillment": {
+          "filePath": "drafts/2026-11/product-updates/inventory-transfers-and-store-fulfillment.md",
+          "contentType": "product-update",
+          "slug": "product-updates/2026-11/inventory-transfers-and-store-fulfillment",
+          "contentHash": "6f81541739e371740e6eb79cab72ac461b132e3c43f96692c83ab1a93a5fb29c",
+          "status": "pending",
+          "hubspotPostId": null,
+          "hubspotUrl": null,
+          "lastAttemptAt": null,
+          "firstPublishedAt": null,
+          "lastPublishedAt": null,
+          "lastAction": null,
+          "replayCount": 0,
+          "lastReplayReason": null,
+          "error": null,
+          "sourceCommit": "e9302c3705a32528df3f6109d59bfa12e389f980"
+        },
+        "product-update:2026-11:cycle-count-accuracy-and-inventory-reconciliation": {
+          "filePath": "drafts/2026-11/product-updates/cycle-count-accuracy-and-inventory-reconciliation.md",
+          "contentType": "product-update",
+          "slug": "product-updates/2026-11/cycle-count-accuracy-and-inventory-reconciliation",
+          "contentHash": "7c61d725fd1c75b7c25611a39902d791764cee5b6b753cd74ab684997a6fa961",
+          "status": "pending",
+          "hubspotPostId": null,
+          "hubspotUrl": null,
+          "lastAttemptAt": null,
+          "firstPublishedAt": null,
+          "lastPublishedAt": null,
+          "lastAction": null,
+          "replayCount": 0,
+          "lastReplayReason": null,
+          "error": null,
+          "sourceCommit": "e9302c3705a32528df3f6109d59bfa12e389f980"
+        },
+        "product-update:2026-11:order-routing-diagnostics-and-product-calendar": {
+          "filePath": "drafts/2026-11/product-updates/order-routing-diagnostics-and-product-calendar.md",
+          "contentType": "product-update",
+          "slug": "product-updates/2026-11/order-routing-diagnostics-and-product-calendar",
+          "contentHash": "ee2e4eea1dade45ae5babe245a30a91a10444727b707dfc7a8849a49cab60d83",
+          "status": "pending",
+          "hubspotPostId": null,
+          "hubspotUrl": null,
+          "lastAttemptAt": null,
+          "firstPublishedAt": null,
+          "lastPublishedAt": null,
+          "lastAction": null,
+          "replayCount": 0,
+          "lastReplayReason": null,
+          "error": null,
+          "sourceCommit": "e9302c3705a32528df3f6109d59bfa12e389f980"
+        },
+        "product-update:2026-11:print-templates-sso-and-integration-reliability": {
+          "filePath": "drafts/2026-11/product-updates/print-templates-sso-and-integration-reliability.md",
+          "contentType": "product-update",
+          "slug": "product-updates/2026-11/print-templates-sso-and-integration-reliability",
+          "contentHash": "04b6644b87bb737293642b36683c19151880af4b7c00d5f4bde818324de2689f",
+          "status": "pending",
+          "hubspotPostId": null,
+          "hubspotUrl": null,
+          "lastAttemptAt": null,
+          "firstPublishedAt": null,
+          "lastPublishedAt": null,
+          "lastAction": null,
+          "replayCount": 0,
+          "lastReplayReason": null,
+          "error": null,
+          "sourceCommit": "e9302c3705a32528df3f6109d59bfa12e389f980"
+        }
+      }
     }
   }
 }
